@@ -37,7 +37,6 @@
         .col-item { width: 60%; font-size: 15px; color: #2d3748; font-weight: 500; }
         .col-check { width: 20%; text-align: center; font-size: 10px; font-weight: bold; color: #a0aec0; text-transform: uppercase; }
 
-        /* Lógica de Estados */
         .col-comprado { opacity: 0.1; pointer-events: none; transition: 0.3s; }
         .modo-mercado .col-comprado { opacity: 1; pointer-events: auto; }
         .modo-mercado .col-falta input { pointer-events: none; opacity: 0.2; }
@@ -45,7 +44,6 @@
         input[type="checkbox"] { width: 26px; height: 26px; cursor: pointer; accent-color: var(--primary); }
         .comprado-check:checked + span { text-decoration: line-through; color: #cbd5e0; }
 
-        /* Botão Flutuante */
         .footer-controls { position: fixed; bottom: 0; left: 0; width: 100%; background: rgba(255,255,255,0.95); padding: 20px 0; box-shadow: 0 -10px 20px rgba(0,0,0,0.05); display: flex; justify-content: center; z-index: 1000; }
         .btn-main { width: 90%; max-width: 600px; padding: 20px; border: none; border-radius: 15px; font-size: 18px; font-weight: bold; cursor: pointer; transition: 0.4s; color: white; text-transform: uppercase; letter-spacing: 1px; }
         
@@ -110,6 +108,12 @@
     <div class="section-header">🥫 Mercearia</div>
     <table>
         <tbody>
+            <tr><td class="col-item">Arroz</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
+            <tr><td class="col-item">Arroz integral</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
+            <tr><td class="col-item">Feijão preto</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
+            <tr><td class="col-item">Feijão carioca</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
+            <tr><td class="col-item">Óleo</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
+            <tr><td class="col-item">Café</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Açúcar cristal</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Alcaparra</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Atum em lata</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
@@ -124,7 +128,6 @@
             <tr><td class="col-item">Farinha de mandioca</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Farinha de rosca</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Farofa</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
-            <tr><td class="col-item">Feijão preto</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Granola</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Ketchup</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Leite condensado</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
@@ -146,6 +149,8 @@
     <div class="section-header">🧀 Laticínios e Padaria</div>
     <table>
         <tbody>
+            <tr><td class="col-item">Leite integral</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
+            <tr><td class="col-item">Leite em pó</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Chipa</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Iogurte natural</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Manteiga</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
@@ -198,6 +203,8 @@
     <div class="section-header">🥤 Bebidas</div>
     <table>
         <tbody>
+            <tr><td class="col-item">Chá</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
+            <tr><td class="col-item">Água com gás</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Coca zero lata</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
             <tr><td class="col-item">Coca zero garrafa</td><td class="col-check col-falta">Falta <input type="checkbox"></td><td class="col-check col-comprado">OK <input type="checkbox" class="comprado-check"></td></tr>
         </tbody>
